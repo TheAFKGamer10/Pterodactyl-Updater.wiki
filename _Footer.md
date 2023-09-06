@@ -1,0 +1,1 @@
+This script is built by [AFK Hosting](https://afkhosting.win). All rights reserved.
