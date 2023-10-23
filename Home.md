@@ -8,8 +8,7 @@ Supported OS
 Operating System | Version | Supported | Notes
 ----|----|----|----
 Ubuntu | 18.04 | ✅* | 
-  | 20.04 | ✅* |  
-  | 22.04 | ✅* |  
+  | 20.04 | ✅* | 
   | 22.04 | ✅ | Script only tested on Ubuntu 22.04
 CentOS | 7-8 | ❌ | This Script Does NOT Work on CentOS
 Debian | 10 | ✅* |  
